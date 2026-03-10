@@ -1,0 +1,9 @@
+CREATE DATABASE IF NOT EXISTS escolar_admin;
+USE escolar_admin;
+
+CREATE TABLE IF NOT EXISTS alumnos (
+  id BIGINT PRIMARY KEY AUTO_INCREMENT,
+  numero_control VARCHAR(20) NOT NULL UNIQUE,
+  nombre VARCHAR(120) NOT NULL,
+  semestre TINYINT NOT NULL
+) ENGINE=InnoDB;
