@@ -1,22 +1,25 @@
-# Práctica 7 — Índices y crecimiento
+# Práctica 7 — Guía de índices y crecimiento
+
+## Introducción
+Los índices mejoran lecturas pero también incrementan costo de escritura y almacenamiento. La decisión debe ser técnica, no automática.
+
+## Marco teórico
+`EXPLAIN` permite observar cómo el optimizador resuelve consultas. Comparar sin/con índice muestra impacto real en filas examinadas y tiempo.
 
 ## Objetivo
-Medir el impacto de los índices en consultas clave y construir un plan de crecimiento de datos.
+Evaluar impacto de índices en consultas frecuentes y generar plan básico de crecimiento.
 
-## Actividades
-1. Definir una consulta de negocio frecuente (ej. búsqueda por matrícula o fecha).
-2. Medir tiempo sin índice (`EXPLAIN` + tiempo de respuesta).
-3. Crear índice y volver a medir.
-4. Analizar costo de escritura por mantenimiento de índice.
-5. Proyectar crecimiento mensual y umbrales de revisión.
+## Material de apoyo
+- `EXPLAIN`
+- Script SQL de índices generado por el estudiante.
 
-## Plantilla de comparación
-| Caso | Tiempo promedio | Tipo de acceso | Filas examinadas |
-|---|---:|---|---:|
-| Sin índice |  |  |  |
-| Con índice |  |  |  |
+## Pasos de la práctica
+1. Definir consulta crítica de negocio.
+2. Medir desempeño sin índice.
+3. Crear índice y repetir medición.
+4. Comparar resultados y discutir costo-beneficio.
+5. Proyectar crecimiento mensual y frecuencia de revisión.
 
-## Evidencia mínima
-- `EXPLAIN` antes y después.
-- Script SQL de creación del índice.
-- Conclusión con recomendación de mantenimiento (revisión mensual/trimestral).
+## Evidencias
+- Comparativa de tiempos y plan de ejecución.
+- Recomendación técnica final.

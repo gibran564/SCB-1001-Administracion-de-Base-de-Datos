@@ -1,18 +1,23 @@
-# Práctica 11 — Backup lógico
+# Práctica 11 — Guía de respaldo lógico
+
+## Introducción
+Un respaldo sin validación no garantiza recuperación. Esta práctica enfatiza respaldo + verificación.
+
+## Marco teórico
+`mysqldump` genera respaldo lógico portable. Su utilidad depende de periodicidad, consistencia y pruebas de restauración.
 
 ## Objetivo
-Generar respaldos lógicos confiables y verificar que sean restaurables.
+Generar respaldos completos y por esquema, verificando integridad básica de archivos.
 
 ## Material de apoyo
-- Script: `scripts/backup.sh`.
+- Script: `scripts/backup.sh`
 
-## Actividades
-1. Ejecutar respaldo completo de instancia.
+## Pasos de la práctica
+1. Ejecutar respaldo completo.
 2. Ejecutar respaldo por esquema crítico.
-3. Validar que los archivos no estén vacíos y contengan sentencias SQL.
-4. Calcular tiempo de respaldo y tamaño generado.
+3. Validar tamaño y contenido de archivos.
+4. Registrar tiempo de ejecución y ventana de respaldo.
 
 ## Evidencias
-- Comandos ejecutados y rutas de salida.
-- Captura de `ls -lh` sobre archivos `.sql`.
-- Comentario técnico sobre ventana de respaldo y afectación operativa.
+- Captura de archivos `.sql` generados.
+- Comentario técnico sobre factibilidad operativa.

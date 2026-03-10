@@ -1,29 +1,24 @@
-# Práctica 6 — Usuarios y roles
+# Práctica 6 — Guía de usuarios y roles
+
+## Introducción
+La administración de identidades define quién puede hacer qué dentro del SGBD. Este control es esencial para seguridad y auditoría.
+
+## Marco teórico
+El principio de mínimo privilegio reduce riesgos al limitar permisos al mínimo necesario. En MySQL, roles simplifican la asignación de privilegios por perfil.
 
 ## Objetivo
-Configurar usuarios y roles bajo el principio de mínimo privilegio, validando accesos permitidos y bloqueados.
+Configurar usuarios y roles funcionales, comprobando accesos autorizados y denegados.
 
 ## Material de apoyo
-- Script de referencia: `scripts/usuarios-roles.sql`.
-- Consulta de verificación:
+- Script: `scripts/usuarios-roles.sql`
+- Consulta: `SHOW GRANTS FOR 'operador_u3'@'localhost';`
 
-```sql
-SHOW GRANTS FOR 'operador_u3'@'localhost';
-SELECT user, host FROM mysql.user;
-```
-
-## Actividades guiadas
-1. Ejecutar creación de rol y usuario operativo.
-2. Asignar únicamente privilegios requeridos (`SELECT`, `INSERT`, `UPDATE`).
+## Pasos de la práctica
+1. Crear rol y usuario operativo.
+2. Asignar privilegios mínimos requeridos.
 3. Probar operaciones permitidas.
-4. Intentar una operación no permitida (`DROP`, `ALTER`) y documentar el error.
-
-## Preguntas de análisis
-- ¿Qué riesgo se reduce al no otorgar `ALL PRIVILEGES`?
-- ¿Qué diferencia hay entre rol y usuario en administración diaria?
-- ¿Qué política propondrías para alta/baja de cuentas?
+4. Intentar operación no autorizada y registrar error.
 
 ## Evidencias
-- Script ejecutado con comentarios.
-- Salida de `SHOW GRANTS`.
-- Captura de prueba de acceso denegado.
+- Salida `SHOW GRANTS`.
+- Captura de prueba denegada.

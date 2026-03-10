@@ -1,18 +1,23 @@
-# Práctica 15 — Replicación segura
+# Práctica 15 — Guía de replicación segura
+
+## Introducción
+La replicación mejora disponibilidad, pero mal configurada puede abrir riesgos de seguridad y consistencia.
+
+## Marco teórico
+Una réplica requiere usuario dedicado y permisos acotados (`REPLICATION SLAVE/CLIENT`). Además, se deben proteger credenciales y canal.
 
 ## Objetivo
-Configurar lineamientos de replicación segura con usuario dedicado y privilegios limitados.
+Definir configuración base de replicación con enfoque seguro.
 
 ## Material de apoyo
-- Script base: `scripts/replicacion-segura.sql`.
+- Script: `scripts/replicacion-segura.sql`
 
-## Actividades
-1. Crear usuario exclusivo para replicación.
-2. Restringir host origen y permisos.
-3. Verificar estado del canal (`SHOW REPLICA STATUS`).
-4. Documentar medidas para protección de credenciales.
+## Pasos de la práctica
+1. Crear usuario dedicado para réplica.
+2. Restringir host de conexión.
+3. Configurar canal de replicación en entorno de laboratorio.
+4. Verificar estado con `SHOW REPLICA STATUS`.
 
 ## Evidencias
-- Configuración aplicada (sin exponer contraseñas reales).
-- Captura del estado de replicación.
-- Riesgos y mitigaciones propuestas.
+- Configuración aplicada (sin exponer secretos).
+- Estado del canal y observaciones.

@@ -1,14 +1,28 @@
-# Práctica 4 — Configuración y comandos de alta/baja
+# Práctica 4 — Guía de operación de alta/baja del servicio MySQL
+
+## Introducción
+El DBA debe operar el servicio de forma controlada para aplicar cambios, atender incidencias y evitar interrupciones innecesarias.
+
+## Marco teórico
+En Linux, `systemd` administra el ciclo de vida de servicios. Los comandos de arranque, paro y reinicio impactan disponibilidad y deben ejecutarse con validación posterior.
 
 ## Objetivo
-Aplicar cambios controlados de configuración y administrar el servicio MySQL con systemd.
+Aplicar cambios de configuración y operar el servicio MySQL con procedimientos seguros.
 
-## Actividades
-1. Editar parámetros principales en `mysqld.cnf`.
-2. Reiniciar y validar el servicio.
-3. Probar comandos de operación y registrar resultados.
+## Material de apoyo
+- Script: `scripts/start-stop.sh`
+- Comando de verificación: `systemctl status mysql`
 
-## Evidencia mínima
+## Pasos de la práctica
+1. Revisar y respaldar archivo de configuración activo.
+2. Aplicar un cambio simple en `mysqld.cnf` (laboratorio).
+3. Ejecutar paro/inicio/reinicio del servicio con script de apoyo.
+4. Validar estado final y revisar logs de error.
+
+## Resultados esperados
+- Servicio disponible después de la operación.
+- Cambios documentados y trazables.
+
+## Evidencias
 - Captura de `systemctl status mysql`.
-- Cambios documentados en `mysqld.cnf`.
-- Ejecución de script `start-stop.sh`.
+- Bitácora de comandos y resultados.

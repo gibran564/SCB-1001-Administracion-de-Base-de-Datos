@@ -1,30 +1,24 @@
-# Práctica 5 — Tablespaces y archivos de datos
+# Práctica 5 — Guía de tablespaces y archivos de datos
+
+## Introducción
+El crecimiento de datos exige decisiones de almacenamiento bien fundamentadas. Esta práctica conecta estructura lógica con evidencia física en disco.
+
+## Marco teórico
+InnoDB guarda datos en tablespaces y archivos `.ibd` (según configuración). Su monitoreo permite proyectar capacidad y prevenir saturación.
 
 ## Objetivo
-Comprender cómo MySQL (InnoDB) organiza el almacenamiento físico para poder planear crecimiento de la base sin comprometer rendimiento.
-
-## Competencias a reforzar
-- Interpretar la relación entre esquema lógico y archivos físicos.
-- Identificar tamaño y crecimiento de tablas.
-- Justificar una estrategia de expansión por capacidad.
+Analizar cómo crecen tablas y archivos físicos al insertar datos de prueba.
 
 ## Material de apoyo
-- Script base: `scripts/crear-tablespaces.sql`.
-- Comandos recomendados:
+- Script: `scripts/crear-tablespaces.sql`
+- Comandos: `SHOW TABLE STATUS`, `du -sh /var/lib/mysql`
 
-```bash
-mysql -uroot -p -e "SHOW VARIABLES LIKE 'datadir';"
-mysql -uroot -p -e "SHOW TABLE STATUS FROM escolar;"
-sudo du -sh /var/lib/mysql
-```
-
-## Actividades
-1. Crear esquema y tablas de prueba con el script.
-2. Insertar datos de prueba para forzar crecimiento.
+## Pasos de la práctica
+1. Crear esquema y tablas con el script.
+2. Insertar datos de prueba para simular crecimiento.
 3. Medir tamaño por tabla y tamaño total del `datadir`.
-4. Explicar cómo escalarías almacenamiento para 6 meses.
+4. Proponer estrategia de crecimiento a 6 meses.
 
-## Evidencias mínimas
-- Capturas de comandos ejecutados.
-- Tabla comparativa de tamaños antes/después.
-- Conclusión técnica (máximo 1 página) sobre capacidad.
+## Evidencias
+- Tabla de tamaños antes/después.
+- Conclusión técnica de capacidad.

@@ -1,26 +1,25 @@
-# Práctica 8 — JDBC para administración básica (DDL/DML)
+# Práctica 8 — Guía JDBC para DDL/DML controlado
+
+## Introducción
+El futuro DBA debe comprender cómo la aplicación impacta al SGBD. JDBC permite ejecutar SQL con control directo de conexión y transacciones.
+
+## Marco teórico
+En JDBC, el control de `autoCommit`, `commit` y `rollback` define consistencia ante errores. Esta práctica refuerza integridad transaccional en escenarios reales.
 
 ## Objetivo
-Integrar una aplicación Java con MySQL usando JDBC para ejecutar cambios controlados de estructura y datos.
+Ejecutar operaciones DDL y DML desde Java validando manejo de transacciones.
 
-## Material de apoyo sugerido
-- `application.properties` con conexión local.
-- Clase de conexión y manejo de transacciones (`setAutoCommit(false)`).
+## Material de apoyo
+- Proyecto Java/Spring Boot de laboratorio.
+- Consola MySQL para verificar resultados.
 
-## Actividades
-1. Conectarse al SGBD con credenciales no administrativas.
-2. Ejecutar un script DDL (creación de tabla).
-3. Ejecutar DML en transacción (`INSERT`/`UPDATE`).
-4. Forzar un error para comprobar `rollback`.
-5. Registrar en el reporte la diferencia entre ejecución exitosa y reversión.
+## Pasos de la práctica
+1. Configurar conexión JDBC con usuario no administrador.
+2. Ejecutar DDL desde código.
+3. Ejecutar DML en transacción.
+4. Simular error y validar `rollback`.
+5. Confirmar estado final en base de datos.
 
 ## Evidencias
-- Fragmentos de código JDBC.
-- Salidas de consola con commit/rollback.
-- Consulta final que confirme consistencia de datos.
-
-## Criterio de calidad
-No se evalúa solo "que funcione", sino que el estudiante explique:
-- por qué usa transacciones,
-- cómo maneja excepciones,
-- y qué riesgos evita en operación real.
+- Fragmentos de código y salida de ejecución.
+- Consulta final de verificación de consistencia.

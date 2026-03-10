@@ -1,13 +1,15 @@
-# Práctica 2 — Estructura de memoria en MySQL
+# Práctica 2 — Guía de análisis de estructura de memoria en MySQL
+
+## Introducción
+El desempeño de un SGBD depende en gran medida de su uso de memoria. Esta práctica permite identificar parámetros clave para diagnosticar cuellos de botella.
+
+## Marco teórico
+MySQL usa memorias globales (por ejemplo `innodb_buffer_pool_size`) y por conexión (`sort_buffer_size`, `tmp_table_size`). Una mala configuración provoca uso excesivo de disco, latencias altas o saturación de RAM.
 
 ## Objetivo
-Identificar los componentes principales de memoria de MySQL y su relación con el rendimiento.
+Relacionar parámetros de memoria con comportamiento de carga y proponer ajustes básicos.
 
-## Competencias
-- Interpretar variables de configuración relacionadas con memoria.
-- Relacionar síntomas de rendimiento con parámetros ajustables.
-
-## Comandos de apoyo
+## Material de apoyo
 ```sql
 SHOW VARIABLES LIKE 'innodb_buffer_pool_size';
 SHOW VARIABLES LIKE 'max_connections';
@@ -16,13 +18,16 @@ SHOW GLOBAL STATUS LIKE 'Threads_connected';
 SHOW GLOBAL STATUS LIKE 'Created_tmp_disk_tables';
 ```
 
-## Actividades
-1. Levantar configuración base de memoria.
+## Pasos de la práctica
+1. Levantar línea base de parámetros de memoria.
 2. Ejecutar consultas de carga moderada.
-3. Observar cambios en métricas de estado.
-4. Proponer ajuste de 2 parámetros y justificar técnicamente.
+3. Capturar métricas de estado antes y después.
+4. Proponer dos ajustes y justificar técnicamente su impacto.
+
+## Resultados esperados
+- Diagnóstico inicial de configuración.
+- Recomendaciones de ajuste con fundamento.
 
 ## Evidencias
-- Tabla con valores iniciales y recomendados.
-- Explicación del impacto esperado por ajuste.
-- Riesgos de sobreasignación de memoria.
+- Tabla comparativa (valor actual vs valor recomendado).
+- Justificación técnica por parámetro.

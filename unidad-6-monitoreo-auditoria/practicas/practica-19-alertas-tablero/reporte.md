@@ -1,18 +1,23 @@
-# Práctica 19 — Alertas y tablero
+# Práctica 19 — Guía de alertas y tablero
+
+## Introducción
+Un tablero operacional transforma datos técnicos en decisiones rápidas ante incidentes.
+
+## Marco teórico
+Las alertas se diseñan con umbrales y severidad (informativa, advertencia, crítica) para priorizar respuesta.
 
 ## Objetivo
-Definir alertas operativas útiles y un tablero mínimo para seguimiento diario del SGBD.
+Definir indicadores críticos, umbrales y acciones de respuesta para monitoreo diario.
 
 ## Material de apoyo
-- Script de umbrales: `scripts/alertas-umbral.sql`.
+- Script: `scripts/alertas-umbral.sql`
 
-## Actividades
-1. Definir 5 indicadores críticos (CPU, conexiones, slow queries, disco, errores).
-2. Establecer umbrales de alerta por severidad.
-3. Diseñar un tablero básico (hoja de cálculo o herramienta de monitoreo).
-4. Simular un evento y registrar respuesta operativa.
+## Pasos de la práctica
+1. Seleccionar 5 indicadores críticos.
+2. Definir umbral por severidad para cada indicador.
+3. Diseñar tablero mínimo de seguimiento.
+4. Simular alerta y registrar respuesta.
 
 ## Evidencias
 - Matriz indicador/umbral/acción.
-- Captura de tablero con datos.
-- Bitácora de simulación de alerta.
+- Captura del tablero y bitácora de simulación.

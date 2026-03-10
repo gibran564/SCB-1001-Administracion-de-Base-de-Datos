@@ -1,25 +1,23 @@
-# Práctica 9 — Consultas lentas
+# Práctica 9 — Guía de análisis de consultas lentas
+
+## Introducción
+Una base puede estar activa pero degradada. El análisis de consultas lentas ayuda a detectar cuellos de botella antes de que escalen.
+
+## Marco teórico
+`slow_query_log` registra sentencias que superan un umbral de tiempo. Su revisión periódica orienta optimizaciones de índices, estructura o sentencias.
 
 ## Objetivo
-Habilitar y analizar el `slow_query_log` para identificar consultas de alto costo y proponer mejoras.
+Detectar consultas costosas y proponer mejoras medibles.
 
 ## Material de apoyo
-- Script: `scripts/analisis-slowlog.sh`.
-- Variables clave:
+- Script: `scripts/analisis-slowlog.sh`
 
-```sql
-SHOW VARIABLES LIKE 'slow_query_log';
-SHOW VARIABLES LIKE 'long_query_time';
-SHOW VARIABLES LIKE 'slow_query_log_file';
-```
-
-## Actividades
-1. Activar el log de consultas lentas.
-2. Ejecutar carga de trabajo de prueba.
-3. Ordenar consultas por tiempo.
-4. Elegir 2 consultas críticas y proponer optimización (índice, reescritura, partición).
+## Pasos de la práctica
+1. Habilitar `slow_query_log` y ajustar `long_query_time`.
+2. Ejecutar carga de prueba.
+3. Analizar top de consultas lentas con el script.
+4. Optimizar al menos dos consultas y medir nuevamente.
 
 ## Evidencias
-- Fragmento del slow log analizado.
-- Comparativa antes/después de la optimización.
-- Conclusión con impacto técnico esperado.
+- Fragmento de slow log antes/después.
+- Tabla comparativa de mejora.

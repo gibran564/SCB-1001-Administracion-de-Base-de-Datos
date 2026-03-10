@@ -1,18 +1,23 @@
-# Práctica 18 — Auditoría
+# Práctica 18 — Guía de auditoría operativa
+
+## Introducción
+La auditoría permite reconstruir eventos y responsabilizar acciones dentro del SGBD.
+
+## Marco teórico
+`performance_schema` y/o plugins de auditoría facilitan trazabilidad de sentencias y actividad de usuarios privilegiados.
 
 ## Objetivo
-Registrar operaciones críticas para mejorar trazabilidad y cumplimiento operativo.
+Registrar y analizar eventos críticos de operación para fortalecer trazabilidad.
 
 ## Material de apoyo
-- Script: `scripts/auditoria-basica.sql`.
+- Script: `scripts/auditoria-basica.sql`
 
-## Actividades
-1. Habilitar estrategia de auditoría básica (según capacidades del entorno).
-2. Registrar eventos DDL y accesos administrativos.
-3. Consultar registros y correlacionar usuario-fecha-acción.
-4. Identificar un evento de riesgo y redactar recomendación.
+## Pasos de la práctica
+1. Verificar disponibilidad de `performance_schema`.
+2. Consultar eventos de sentencias globales.
+3. Identificar actividad inusual o de riesgo.
+4. Redactar recomendación de control.
 
 ## Evidencias
-- Registro de eventos auditados.
-- Tabla de eventos críticos detectados.
-- Propuesta de política de retención de auditoría.
+- Resultado de consultas de auditoría.
+- Hallazgo y acción propuesta.
